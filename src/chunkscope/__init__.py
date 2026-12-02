@@ -8,7 +8,7 @@ Chonkie, Docling and Unstructured chunks. Everything runs locally; the report
 is a single offline HTML file.
 """
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 from .analyze import analyze, compare  # noqa: E402
 from .api import report, save  # noqa: E402

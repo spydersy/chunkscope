@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 (2026-12-02)
+
+- Official documentation at [belarif.com/chunkscope](https://belarif.com/chunkscope), linked from the package metadata and the README. No code changes.
+
 ## 0.2.0 (2026-12-02)
 
 First public release.

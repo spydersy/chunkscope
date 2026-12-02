@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "chunkscope"
-version = "0.2.0"
+version = "0.2.1"
 description = "See how your RAG chunking splits your documents: an offline HTML report for any chunker or framework."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -28,8 +28,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/spydersy/chunkscope"
-Documentation = "https://github.com/spydersy/chunkscope/blob/main/docs/API.md"
+Homepage = "https://belarif.com/chunkscope"
+Documentation = "https://belarif.com/chunkscope"
 Repository = "https://github.com/spydersy/chunkscope"
 Issues = "https://github.com/spydersy/chunkscope/issues"
 Changelog = "https://github.com/spydersy/chunkscope/blob/main/CHANGELOG.md"

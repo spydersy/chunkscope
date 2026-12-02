@@ -1,6 +1,6 @@
 # chunkscope API reference
 
-Version 0.2.0. Everything listed here is public and covered by tests. Anything else in the package is internal and may change.
+Version 0.2.1. Everything listed here is public and covered by tests. Anything else in the package is internal and may change.
 
 ## At a glance
 

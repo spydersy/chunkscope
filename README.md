@@ -1,5 +1,7 @@
 # chunkscope
 
+**Documentation: [belarif.com/chunkscope](https://belarif.com/chunkscope)**
+
 **See how your RAG chunking splits your documents.** One line in your existing pipeline produces an offline HTML report. The report shows every chunk in place in the source text, where chunks overlap, which text ended up in no chunk, the size distribution, and the boundary bugs that quietly hurt retrieval.
 
 - **Any chunking method:** fixed-size, recursive, sentence, Markdown or heading-aware, semantic, LLM-based, hierarchical, or your own.
@@ -8,7 +10,7 @@
 - **Private by design:** the report is one HTML file with no network access (enforced by a Content-Security-Policy), no CDN and no telemetry. Safe for confidential documents.
 - **No dependencies:** standard library only. Tokenizers are optional extras.
 
-> Status: alpha (0.2.0). The API may still change. LangChain, LlamaIndex, Haystack and Chonkie are tested against the real libraries; Docling and Unstructured support is based on their documented output and not yet tested against the libraries themselves. Reports of problems are welcome in the [issues](https://github.com/spydersy/chunkscope/issues).
+> Status: alpha (0.2.1). The API may still change. LangChain, LlamaIndex, Haystack and Chonkie are tested against the real libraries; Docling and Unstructured support is based on their documented output and not yet tested against the libraries themselves. Reports of problems are welcome in the [issues](https://github.com/spydersy/chunkscope/issues).
 
 ## All methods
 
@@ -23,7 +25,7 @@
 | `chunkscope.tokenizers.*` | count sizes like your embedding model (tiktoken, Hugging Face, words) |
 | `chunkscope report` / `chunkscope compare` | the same from the command line |
 
-Every parameter, return value, error and usage is documented in **[docs/API.md](https://github.com/spydersy/chunkscope/blob/main/docs/API.md)**. How to read and use the HTML report is explained in **[docs/REPORT.md](https://github.com/spydersy/chunkscope/blob/main/docs/REPORT.md)**.
+The full guide, with a live example report, is at **[belarif.com/chunkscope](https://belarif.com/chunkscope)**. Every parameter, return value, error and usage is also documented in **[docs/API.md](https://github.com/spydersy/chunkscope/blob/main/docs/API.md)**. How to read and use the HTML report is explained in **[docs/REPORT.md](https://github.com/spydersy/chunkscope/blob/main/docs/REPORT.md)**.
 
 ## Install
 
