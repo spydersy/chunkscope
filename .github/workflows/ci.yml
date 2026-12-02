@@ -19,6 +19,10 @@ jobs:
 
   integration:
     runs-on: ubuntu-latest
+    env:
+      # uv hardlinks packages from its cache on Linux; recent nltk (used by
+      # LlamaIndex) refuses to read hardlinked data files, so copy instead.
+      UV_LINK_MODE: copy
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
