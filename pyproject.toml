@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chunkscope"
+version = "0.2.0"
+description = "See how your RAG chunking splits your documents: an offline HTML report for any chunker or framework."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Achraf Belarif" }]
+keywords = ["rag", "chunking", "text-splitting", "visualization", "llm", "retrieval", "embeddings"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/spydersy/chunkscope"
+Documentation = "https://github.com/spydersy/chunkscope/blob/main/docs/API.md"
+Repository = "https://github.com/spydersy/chunkscope"
+Issues = "https://github.com/spydersy/chunkscope/issues"
+Changelog = "https://github.com/spydersy/chunkscope/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+tiktoken = ["tiktoken>=0.5"]
+hf = ["tokenizers>=0.15"]
+
+[project.scripts]
+chunkscope = "chunkscope.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+integration = [
+    "langchain-text-splitters",
+    "llama-index-core",
+    "haystack-ai",
+    "chonkie",
+    "tiktoken",
+]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/README.md", "/LICENSE", "/CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]  # tests do not depend on the editable-install .pth file (macOS may flag it hidden)
+testpaths = ["tests"]
+markers = ["integration: runs real RAG frameworks (skipped when they are not installed)"]

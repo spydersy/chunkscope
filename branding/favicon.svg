@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke-width="1.5" stroke-linecap="round" role="img" aria-labelledby="favicon-title">
+  <title id="favicon-title">chunkscope favicon</title>
+  <style>
+    .ink { stroke: #1F2328; }
+    .blue { stroke: #2F6FDE; }
+    .green { stroke: #1E965A; }
+    .violet { stroke: #8454D6; }
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #E7E7E7; }
+      .blue { stroke: #7AA7FF; }
+      .green { stroke: #5AC88C; }
+      .violet { stroke: #B48CFF; }
+    }
+  </style>
+  <circle class="ink" cx="7" cy="7" r="5.25"/>
+  <path class="ink" d="M10.75 10.75l3.5 3.5"/>
+  <path class="blue" d="M5.25 4.5h3.5"/>
+  <path class="green" d="M4.25 7h5.5"/>
+  <path class="violet" d="M5.25 9.5h2.5"/>
+</svg>
