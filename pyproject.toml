@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Achraf Belarif" }]
+authors = [{ name = "Achraf Belarif", email = "contact@belarif.com" }]
 keywords = ["rag", "chunking", "text-splitting", "visualization", "llm", "retrieval", "embeddings"]
 classifiers = [
     "Development Status :: 3 - Alpha",
